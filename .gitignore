@@ -2,5 +2,8 @@
 .claude
 CLAUDE.md
 
+# Dependencies
+node_modules/
+
 # Config
 .vscode
